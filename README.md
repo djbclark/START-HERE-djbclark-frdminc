@@ -184,6 +184,19 @@ Copies of other people's software, kept for reference with no changes of mine:
 [frdminc/directfb-core-DirectFB](https://github.com/frdminc/directfb-core-DirectFB) (DirectFB). Use their upstream
 projects instead.
 
+### Electronics and bench
+
+42. [frdminc/ssmaxx-pub](https://github.com/frdminc/ssmaxx-pub): a two-channel
+    stimulation-device test instrument driven by a Digilent Analog Discovery 2 — a
+    constant-current biphasic/triphasic channel pair and a high-voltage
+    capacitive-discharge channel, reproducing TENS/EMS/NMES-class waveform
+    envelopes into resistive dummy loads for verifying electrodes, cables,
+    isolation barriers and dosimetry. Design record, lookups and the AD2
+    controller emulator (159 tests) after three review rounds; hardware build
+    not started. Feedback welcome on the parts questions in its
+    `docs/feedback-questions.md`.
+
+
 ## Forks we changed
 
 The forks below are grouped by topic. Some are projects in their own right, and their entries say what they add.
