@@ -8,8 +8,8 @@ The public index of all of djbclark's public repositories: `README.md`, plus the
 1. Canonical: `github.com/frdminc/START-HERE-djbclark-frdminc`, branch `main`. Edit only there.
 2. Mirrors are read-only copies; never push to one by hand:
    - `github.com/{djbclark,djbcsipb,Maynard-Daycare}/START-HERE-djbclark-frdminc`, pushed by
-     `.github/workflows/mirror.yml` with one fine-grained token per owner, held in the canonical repo's secrets
-     `MIRROR_TOKEN_DJBCLARK`, `MIRROR_TOKEN_DJBCSIPB` and `MIRROR_TOKEN_MAYNARD_DAYCARE`.
+     `.github/workflows/mirror.yml` with one classic token (scopes `public_repo`, `workflow`), held in the
+     canonical repo's secret `MIRROR_TOKEN`.
    - `forgejo.mit.edu/djbclark/START-HERE-djbclark-frdminc`, a Forgejo pull mirror of the canonical repo.
 
 ## Rules for README.md

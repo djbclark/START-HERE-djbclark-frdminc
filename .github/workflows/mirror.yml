@@ -19,13 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - owner: djbclark
-            secret: MIRROR_TOKEN_DJBCLARK
-          - owner: djbcsipb
-            secret: MIRROR_TOKEN_DJBCSIPB
-          - owner: Maynard-Daycare
-            secret: MIRROR_TOKEN_MAYNARD_DAYCARE
+        owner: [djbclark, djbcsipb, Maynard-Daycare]
     steps:
       - uses: actions/checkout@v5
         with:
@@ -33,12 +27,12 @@ jobs:
           persist-credentials: false
       - name: Push to ${{ matrix.owner }}
         env:
-          TOKEN: ${{ secrets[matrix.secret] }}
+          # Classic PAT, scopes public_repo + workflow (the mirror carries this file).
+          TOKEN: ${{ secrets.MIRROR_TOKEN }}
           OWNER: ${{ matrix.owner }}
-          SECRET_NAME: ${{ matrix.secret }}
         run: |
           if [ -z "$TOKEN" ]; then
-            echo "::error::secret $SECRET_NAME is not set"
+            echo "::error::secret MIRROR_TOKEN is not set"
             exit 1
           fi
           git push --force "https://x-access-token:${TOKEN}@github.com/${OWNER}/START-HERE-djbclark-frdminc.git" HEAD:refs/heads/main
