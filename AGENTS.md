@@ -15,8 +15,10 @@ The public index of all of djbclark's public repositories: `README.md`, plus the
 ## Rules for README.md
 
 1. **Public repositories only.** Never name a private repository, host or service.
-2. **Ordered by general interest**, most to least: what a stranger with a common need would use first. Originals
-   come first, then the forks we changed, in the same order. No grouping by owner.
+2. **Grouped by topic, then ordered by general interest** within each topic: AI development tools, AI not
+   development, sysadmin and configuration management, Android/keyboards/hardware, MIT/SIPB, other support repos,
+   deprecated, historical. Originals come first; then "Forks we changed", split into the same topics. No grouping
+   by owner, and no design/prototype section (a design-only repo says so in its own entry).
 3. **Owners covered:** GitHub `djbclark`, `frdminc`, `djbcsipb`, `Bcfg2`, `pkb-rocks`, `pikans` and
    `Maynard-Daycare`; Forgejo `djbclark/`, mostly through its own index
    (`forgejo.mit.edu/djbclark/mit`, `README.md`). Forks with no commits or branches of ours are left out.
