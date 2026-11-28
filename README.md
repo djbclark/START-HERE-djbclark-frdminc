@@ -135,7 +135,11 @@ None of these installs as-is for anyone else; they show how one person runs many
 35. [frdminc/homebrew-sudo-secretspec](https://github.com/frdminc/homebrew-sudo-secretspec): the Homebrew tap for
     sudo-secretspec (item 41); its formula is not published yet.
 36. [djbclark/box-scripts-site](https://github.com/djbclark/box-scripts-site): the homepage, privacy policy and terms
-    pages that a Google OAuth app needs.
+    pages that a Google OAuth app needs. The profile pages that point here are
+    [djbclark/djbclark](https://github.com/djbclark/djbclark) and the `.github` repositories of
+    [frdminc](https://github.com/frdminc/.github), [djbcsipb](https://github.com/djbcsipb/.github),
+    [Maynard-Daycare](https://github.com/Maynard-Daycare/.github) and [Bcfg2](https://github.com/Bcfg2/.github), plus
+    [djbclark/.profile](https://forgejo.mit.edu/djbclark/.profile) on Forgejo.
 
 ### Historical
 
