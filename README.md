@@ -142,7 +142,7 @@ open issues on the frdminc one.
 32. [frdminc/homebrew-sudo-secretspec](https://github.com/frdminc/homebrew-sudo-secretspec): the Homebrew tap for
     sudo-secretspec (item 42); its formula is not published yet.
 33. [frdminc/barnowl-test-evidence](https://github.com/frdminc/barnowl-test-evidence): test logs and screenshots for
-    my pull requests to BarnOwl (item 63).
+    my pull requests to BarnOwl (item 64).
 34. [djbclark/box-scripts-site](https://github.com/djbclark/box-scripts-site): the homepage, privacy policy and terms
     pages that a Google OAuth app needs. The profile pages that point here are
     [djbclark/djbclark](https://github.com/djbclark/djbclark) and the `.github` repositories of
@@ -265,38 +265,43 @@ the change came from.
 59. [djbclark/plektra-djbclark](https://github.com/djbclark/plektra-djbclark) (from item 20): my upstream contributions
     to Plektra (autocorrect undo, Alt/Ctrl latching, Enter-to-send, device-test selectors) and personal builds.
     Not an official release.
-60. [frdminc/ShizukuPlus](https://github.com/frdminc/ShizukuPlus) (Shizuku+ fixes, all closed upstream) and
-    [frdminc/physiboard](https://github.com/frdminc/physiboard) (Titan 2 Elite keyboard).
+60. [frdminc/ShizukuPlus](https://github.com/frdminc/ShizukuPlus) (from
+    [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)): a fork of Shizuku+ with about 15 of my fix
+    pull requests on thejaustin/ShizukuPlus, all closed upstream.
+61. [frdminc/physiboard](https://github.com/frdminc/physiboard) (from
+    [brobata/physiboard](https://github.com/brobata/physiboard)): a fork of PhysiBoard, a keyboard for the Unihertz
+    Titan 2 Elite. My long-press behaviour screen pull request is closed and a docs and spec pull request is open. Its
+    main branch is the 3.0 spec rewrite, not the shipping app.
 
 ### MIT, SIPB and Athena
 
-61. [djbcsipb/libkrun-sipb](https://github.com/djbcsipb/libkrun-sipb) and
+62. [djbcsipb/libkrun-sipb](https://github.com/djbcsipb/libkrun-sipb) and
     [djbcsipb/crun](https://github.com/djbcsipb/crun): libkrun and crun as patched for SIPB's Hyades microVM hosting
     (TSI networking fixes, exec-server hardening); see item 31.
-62. [frdminc/libkrun](https://github.com/frdminc/libkrun) and [frdminc/libkrunfw](https://github.com/frdminc/libkrunfw)
+63. [frdminc/libkrun](https://github.com/frdminc/libkrun) and [frdminc/libkrunfw](https://github.com/frdminc/libkrunfw)
     → [libkrun/libkrun](https://github.com/libkrun/libkrun) and [libkrunfw](https://github.com/libkrun/libkrunfw): microVM init and TSI kernel-patch fixes.
-63. [frdminc/barnowl](https://github.com/frdminc/barnowl) → [barnowl/barnowl](https://github.com/barnowl/barnowl)
+64. [frdminc/barnowl](https://github.com/frdminc/barnowl) → [barnowl/barnowl](https://github.com/barnowl/barnowl)
     (Zephyr chat client): module loading, styles and header display fixes.
 
 ### Other apps
 
-64. [frdminc/bottom](https://github.com/frdminc/bottom) → [ClementTsang/bottom](https://github.com/ClementTsang/bottom)
+65. [frdminc/bottom](https://github.com/frdminc/bottom) → [ClementTsang/bottom](https://github.com/ClementTsang/bottom)
     (terminal system monitor): hidden-column width fix.
-65. [frdminc/plocate-macos](https://github.com/frdminc/plocate-macos) →
+66. [frdminc/plocate-macos](https://github.com/frdminc/plocate-macos) →
     [ylluminate/plocate-macos](https://github.com/ylluminate/plocate-macos) (fast `locate` for macOS): four firmlink and
     atime fixes.
-66. Apps: [djbclark/Thaw](https://github.com/djbclark/Thaw) (macOS menu bar manager),
+67. Apps: [djbclark/Thaw](https://github.com/djbclark/Thaw) (macOS menu bar manager),
     [frdminc/right-folder](https://github.com/frdminc/right-folder) (Mac Open and Save dialogs) and
     [djbclark/wastebin](https://github.com/djbclark/wastebin) (pastebin feature branches).
 
 ### Old forks and group repositories
 
-67. [pikans](https://github.com/pikans) house tools, with changes by its members:
+68. [pikans](https://github.com/pikans) house tools, with changes by its members:
     [simple-https-server](https://github.com/pikans/simple-https-server) (HTTPS file server with Let's Encrypt),
     [mealplan](https://github.com/pikans/mealplan), [musicazooing](https://github.com/pikans/musicazooing),
     [listproxy](https://github.com/pikans/listproxy) (Moira-list-gated HTTPS proxy),
     [gollum-public](https://github.com/pikans/gollum-public) and [pikarush](https://github.com/pikans/pikarush).
-68. Old experiments: [djbclark/huginn](https://github.com/djbclark/huginn) (Huginn agent branches),
+69. Old experiments: [djbclark/huginn](https://github.com/djbclark/huginn) (Huginn agent branches),
     [frdminc/picasa](https://github.com/frdminc/picasa) (Picasa database export) and
     [djbclark/SDL](https://github.com/djbclark/SDL) (SDL for the BlackBerry Term48 terminal).
 
