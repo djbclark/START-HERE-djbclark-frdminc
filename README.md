@@ -6,7 +6,7 @@ live under several GitHub owners: [frdminc](https://github.com/frdminc), where n
 [djbclark](https://github.com/djbclark) account, [pkb-rocks](https://github.com/pkb-rocks),
 [Bcfg2](https://github.com/Bcfg2), [djbcsipb](https://github.com/djbcsipb) and [pikans](https://github.com/pikans).
 My MIT, SIPB and Athena work is on [forgejo.mit.edu/djbclark](https://forgejo.mit.edu/djbclark), with its own
-index (item 31).
+index (item 32).
 
 The list is ordered by topic and interest, not by owner. My own projects come first, then the forks we changed, which are
 mostly upstream contributions. Each entry says honestly what state it is in: a design that is not built yet says so.
@@ -77,51 +77,52 @@ open issues on the frdminc one.
     computer is managed; most configuration is to be written by AI agents. Nothing is deployed yet. It includes
     the compiler that was
     [frdminc/nix2cf](https://github.com/frdminc/nix2cf) (archived).
-15. [djbclark/stayturgid](https://github.com/djbclark/stayturgid): keeps wireless ADB, Shizuku and SSH running on
+15. [frdminc/fiefd](https://github.com/frdminc/fiefd): the Freedom Included Electronics Fleet, Declarative (`fiefd`) consolidation architecture plan, deduplication audit, shared-submodule roadmap, and VM-less host-native configuration specification unifying our agent and device tooling around `tendcf` and `djbclark-ade` (Wave 0 planning repository).
+16. [djbclark/stayturgid](https://github.com/djbclark/stayturgid): keeps wireless ADB, Shizuku and SSH running on
     unrooted Android phones across reboots, reachable over Tailscale. Setup needs a computer with ADB. Deprecated:
     being replaced by tendcf (which includes nix2cf).
-16. [Bcfg2/bcfg2](https://github.com/Bcfg2/bcfg2): Bcfg2, a Python configuration management system for keeping many
+17. [Bcfg2/bcfg2](https://github.com/Bcfg2/bcfg2): Bcfg2, a Python configuration management system for keeping many
     servers consistent and verifiable. Mature and quiet; its successor work is
-    [bcfg3](https://github.com/bcfg3/bcfg3) (item 58). The project site source is
+    [bcfg3](https://github.com/bcfg3/bcfg3) (item 60). The project site source is
     [Bcfg2/bcfg2.org](https://github.com/Bcfg2/bcfg2.org), and
     [Bcfg2/bcfg2-repo-minimal](https://github.com/Bcfg2/bcfg2-repo-minimal) is a tiny example Bcfg2 repository.
-17. [djbclark/upstream-watch](https://github.com/djbclark/upstream-watch): a GitHub Actions job that sends a
+18. [djbclark/upstream-watch](https://github.com/djbclark/upstream-watch): a GitHub Actions job that sends a
     Telegram message when someone acts on my upstream issues and pull requests.
-18. [djbclark/site-djbclark](https://github.com/djbclark/site-djbclark): the public half of my machines'
+19. [djbclark/site-djbclark](https://github.com/djbclark/site-djbclark): the public half of my machines'
     configuration: inventory, port registry, Ansible roles and NixOS config.
-19. [djbclark/site-dann](https://github.com/djbclark/site-dann): configuration of one NixOS host
+20. [djbclark/site-dann](https://github.com/djbclark/site-dann): configuration of one NixOS host
     (dann.dclark.us) and its tooling.
 
 ### Android, keyboards and hardware
 
-20. [pkb-rocks/plektra](https://github.com/pkb-rocks/plektra): Plektra, advanced hardware-keyboard control on Android
+21. [pkb-rocks/plektra](https://github.com/pkb-rocks/plektra): Plektra, advanced hardware-keyboard control on Android
     (free software, GPLv3), the continuation of Pastiera. A pkb-rocks project that I contribute to; see
     [pkb.rocks](https://pkb.rocks) for downloads.
-21. [pkb-rocks/plektra-dict](https://github.com/pkb-rocks/plektra-dict): dictionaries and physical keyboard layouts
-    for Plektra (item 20), downloaded by the app.
-22. [pkb-rocks/plektra-datadrop](https://github.com/pkb-rocks/plektra-datadrop): the server that receives Plektra's
+22. [pkb-rocks/plektra-dict](https://github.com/pkb-rocks/plektra-dict): dictionaries and physical keyboard layouts
+    for Plektra (item 21), downloaded by the app.
+23. [pkb-rocks/plektra-datadrop](https://github.com/pkb-rocks/plektra-datadrop): the server that receives Plektra's
     opt-in, end-to-end encrypted typing-training sessions.
-23. [pkb-rocks/pkb-rocks.github.io](https://github.com/pkb-rocks/pkb-rocks.github.io): the source of
+24. [pkb-rocks/pkb-rocks.github.io](https://github.com/pkb-rocks/pkb-rocks.github.io): the source of
     [pkb.rocks](https://pkb.rocks): product page, download links, release statistics and Android App Links.
-24. [frdminc/plektra-test-evidence](https://github.com/frdminc/plektra-test-evidence): logs, screenshots and videos
+25. [frdminc/plektra-test-evidence](https://github.com/frdminc/plektra-test-evidence): logs, screenshots and videos
     from device QA of pull requests to Plektra.
-25. [pkb-rocks/plektra-updater-e2e-test](https://github.com/pkb-rocks/plektra-updater-e2e-test): a test fixture for
+26. [pkb-rocks/plektra-updater-e2e-test](https://github.com/pkb-rocks/plektra-updater-e2e-test): a test fixture for
     the Pastiera-to-Plektra update announcement. Its releases are fake test data, not Plektra releases.
-26. [frdminc/RevengeQuickSwitcher](https://github.com/frdminc/RevengeQuickSwitcher): a plugin for the Revenge Android
+27. [frdminc/RevengeQuickSwitcher](https://github.com/frdminc/RevengeQuickSwitcher): a plugin for the Revenge Android
     Discord client that jumps to a server by fuzzy search.
-27. [frdminc/autojs6-typescript](https://github.com/frdminc/autojs6-typescript): a starter and a catalogue of
+28. [frdminc/autojs6-typescript](https://github.com/frdminc/autojs6-typescript): a starter and a catalogue of
     gotchas for writing TypeScript that runs on AutoJs6's Rhino engine on Android.
-28. [frdminc/android-text-integrated-icons](https://github.com/frdminc/android-text-integrated-icons): restyles PNG
+29. [frdminc/android-text-integrated-icons](https://github.com/frdminc/android-text-integrated-icons): restyles PNG
     icons with their labels drawn in, and builds an Android icon pack APK from the command line.
-29. [djbclark/PalmChord](https://github.com/djbclark/PalmChord): the design of a seven-key Bluetooth chording keyboard
+30. [djbclark/PalmChord](https://github.com/djbclark/PalmChord): the design of a seven-key Bluetooth chording keyboard
     the size of a key fob, for typing discreetly with smart glasses. Design only: nothing is built yet.
-30. [frdminc/wristchess-phone](https://github.com/frdminc/wristchess-phone): an unofficial phone build of the Wear OS
+31. [frdminc/wristchess-phone](https://github.com/frdminc/wristchess-phone): an unofficial phone build of the Wear OS
     chess app Wrist Chess; the working notes for the Unihertz Titan 2 Elite port are in
     [frdminc/wristchess-unihertz-titan-2-elite-mod](https://github.com/frdminc/wristchess-unihertz-titan-2-elite-mod).
 
 ### MIT, SIPB and Athena
 
-31. **MIT, SIPB and Athena** ([forgejo.mit.edu/djbclark/mit](https://forgejo.mit.edu/djbclark/mit)): the index of
+32. **MIT, SIPB and Athena** ([forgejo.mit.edu/djbclark/mit](https://forgejo.mit.edu/djbclark/mit)): the index of
     my repositories on MIT's Forgejo. The ones of most interest outside MIT:
     - [kerberos-jail](https://forgejo.mit.edu/djbclark/kerberos-jail): run any Kerberos client confined by Landlock
       and seccomp, with no root, holding only the service tickets you mint for it.
@@ -139,11 +140,11 @@ open issues on the frdminc one.
 
 ### Other support repositories
 
-32. [frdminc/homebrew-sudo-secretspec](https://github.com/frdminc/homebrew-sudo-secretspec): the Homebrew tap for
-    sudo-secretspec (item 42); its formula is not published yet.
-33. [frdminc/barnowl-test-evidence](https://github.com/frdminc/barnowl-test-evidence): test logs and screenshots for
-    my pull requests to BarnOwl (item 64).
-34. [djbclark/box-scripts-site](https://github.com/djbclark/box-scripts-site): the homepage, privacy policy and terms
+33. [frdminc/homebrew-sudo-secretspec](https://github.com/frdminc/homebrew-sudo-secretspec): the Homebrew tap for
+    sudo-secretspec (item 44); its formula is not published yet.
+34. [frdminc/barnowl-test-evidence](https://github.com/frdminc/barnowl-test-evidence): test logs and screenshots for
+    my pull requests to BarnOwl (item 66).
+35. [djbclark/box-scripts-site](https://github.com/djbclark/box-scripts-site): the homepage, privacy policy and terms
     pages that a Google OAuth app needs. The profile pages that point here are
     [djbclark/djbclark](https://github.com/djbclark/djbclark) and the `.github` repositories of
     [frdminc](https://github.com/frdminc/.github), [djbcsipb](https://github.com/djbcsipb/.github),
@@ -152,24 +153,24 @@ open issues on the frdminc one.
 
 ### Deprecated
 
-35. [frdminc/chrome-schismator](https://github.com/frdminc/chrome-schismator): runs several Google Chrome profiles
+36. [frdminc/chrome-schismator](https://github.com/frdminc/chrome-schismator): runs several Google Chrome profiles
     on macOS as separate apps, each with its own Dock icon. Untested on current Chrome and macOS.
-36. [frdminc/termim](https://github.com/frdminc/termim): a pseudo-terminal wrapper that adds input methods (compose
+37. [frdminc/termim](https://github.com/frdminc/termim): a pseudo-terminal wrapper that adds input methods (compose
     key, Korean, Japanese) to any terminal program; a copy of
     its authors' original, not my own code.
-37. [djbclark/nix-globalprotect](https://github.com/djbclark/nix-globalprotect): the GitHub copy of MIT's
-    GlobalProtect VPN client on headless NixOS; the canonical repository is on Forgejo (see item 31).
+38. [djbclark/nix-globalprotect](https://github.com/djbclark/nix-globalprotect): the GitHub copy of MIT's
+    GlobalProtect VPN client on headless NixOS; the canonical repository is on Forgejo (see item 32).
 
 ### Historical
 
-38. [frdminc/bb10qnx](https://github.com/frdminc/bb10qnx): a pkgsrc tree, patches and tools for running Unix
+39. [frdminc/bb10qnx](https://github.com/frdminc/bb10qnx): a pkgsrc tree, patches and tools for running Unix
     software on BlackBerry 10 (QNX). Related: [frdminc/qnxpkgsrcmirror](https://github.com/frdminc/qnxpkgsrcmirror),
     a snapshot kept for one analysis.
-39. [frdminc/terminal-emulator-pty-compose-key](https://github.com/frdminc/terminal-emulator-pty-compose-key):
-    compose-key input for pseudo-terminals, based on item 36, for BlackBerry Q10 keyboards.
-40. [frdminc/blackberry10-audiosubs](https://github.com/frdminc/blackberry10-audiosubs): shell scripts that turned
+40. [frdminc/terminal-emulator-pty-compose-key](https://github.com/frdminc/terminal-emulator-pty-compose-key):
+    compose-key input for pseudo-terminals, based on item 37, for BlackBerry Q10 keyboards.
+41. [frdminc/blackberry10-audiosubs](https://github.com/frdminc/blackberry10-audiosubs): shell scripts that turned
     online video and podcasts into audio for a BlackBerry 10 phone.
-41. Smaller and older: [frdminc/git2sqlite3](https://github.com/frdminc/git2sqlite3) (git history metadata into
+42. Smaller and older: [frdminc/git2sqlite3](https://github.com/frdminc/git2sqlite3) (git history metadata into
     SQLite), [frdminc/sheet-music](https://github.com/frdminc/sheet-music) (LilyPond sheet music),
     [pikans/query-list](https://github.com/pikans/query-list) (prints an MIT Moira list's members),
     [frdminc/pushbullet2irc](https://github.com/frdminc/pushbullet2irc) (a placeholder, never written) and
@@ -186,7 +187,7 @@ projects instead.
 
 ### Electronics and bench
 
-42. [frdminc/ssmaxx-pub](https://github.com/frdminc/ssmaxx-pub): a two-channel
+43. [frdminc/ssmaxx-pub](https://github.com/frdminc/ssmaxx-pub): a two-channel
     stimulation-device test instrument driven by a Digilent Analog Discovery 2 — a
     constant-current biphasic/triphasic channel pair and a high-voltage
     capacitive-discharge channel, reproducing TENS/EMS/NMES-class waveform
@@ -205,37 +206,37 @@ the change came from.
 
 ### AI: development tools
 
-42. [frdminc/sudo-secretspec](https://github.com/frdminc/sudo-secretspec) (from
+44. [frdminc/sudo-secretspec](https://github.com/frdminc/sudo-secretspec) (from
     [cachix/secretspec](https://github.com/cachix/secretspec)): a privilege-separated, audited secrets broker, so
     local AI agents can use credentials without being able to read them. Adds the `sudo-secretspec` client, a
     service-user boundary, an audit ledger, encrypted backups and Homebrew, Linux and Nix packages.
     [djbclark/secretspec-sqlite](https://github.com/djbclark/secretspec-sqlite) develops its SQLite provider for
     upstream.
-43. [frdminc/paseo](https://github.com/frdminc/paseo) (from [getpaseo/paseo](https://github.com/getpaseo/paseo)): my
+45. [frdminc/paseo](https://github.com/frdminc/paseo) (from [getpaseo/paseo](https://github.com/getpaseo/paseo)): my
     patched build of Paseo, which runs many coding agents from desktop, phone and CLI: searchable settings,
     `paseo://` deep links, workspace pins, Android performance work, question cards for Antigravity and signed
     Android builds. Changes go upstream as pull requests.
-44. [frdminc/CodexBar](https://github.com/frdminc/CodexBar) → [steipete/CodexBar](https://github.com/steipete/CodexBar)
+46. [frdminc/CodexBar](https://github.com/frdminc/CodexBar) → [steipete/CodexBar](https://github.com/steipete/CodexBar)
     (macOS menu bar AI usage limits): notification threading, all-accounts usage, provider sorting, Google credit
     display.
-45. [frdminc/herdr](https://github.com/frdminc/herdr) → [herdrdev/herdr](https://github.com/herdrdev/herdr)
+47. [frdminc/herdr](https://github.com/frdminc/herdr) → [herdrdev/herdr](https://github.com/herdrdev/herdr)
     (terminal workspace for coding agents): many small fixes to copy mode, clipboard, focus, scrolling and the sidebar.
-46. [frdminc/paseo4herdr](https://github.com/frdminc/paseo4herdr) (from [sdananjay/paseo-herdr](https://github.com/sdananjay/paseo-herdr)): a Paseo plugin for
+48. [frdminc/paseo4herdr](https://github.com/frdminc/paseo4herdr) (from [sdananjay/paseo-herdr](https://github.com/sdananjay/paseo-herdr)): a Paseo plugin for
     chatting with OMP agents running in Herdr terminal sessions, from desktop or phone. Rewritten and hardened
     here; alpha.
-47. [frdminc/cline](https://github.com/frdminc/cline), [frdminc/litellm](https://github.com/frdminc/litellm),
+49. [frdminc/cline](https://github.com/frdminc/cline), [frdminc/litellm](https://github.com/frdminc/litellm),
     [frdminc/litellm-docs](https://github.com/frdminc/litellm-docs), [frdminc/firecrawl](https://github.com/frdminc/firecrawl),
     [frdminc/crush](https://github.com/frdminc/crush), [frdminc/orca](https://github.com/frdminc/orca) and
     [frdminc/Graft](https://github.com/frdminc/Graft): one or two pull requests each to these AI coding tools (shell
     isolation for Cline, a ClinePass provider for LiteLLM, an SSRF proxy port for Firecrawl, YOLO mode for Crush,
     sidebar filters for Orca, a hook-guard fix for Graft).
-48. Paseo and Herdr plugins: [frdminc/paseo-plugins-omercnet](https://github.com/frdminc/paseo-plugins-omercnet) (PR
+50. Paseo and Herdr plugins: [frdminc/paseo-plugins-omercnet](https://github.com/frdminc/paseo-plugins-omercnet) (PR
     Radar features), [frdminc/paseo-plugins-gpambrozio](https://github.com/frdminc/paseo-plugins-gpambrozio),
     [frdminc/paseo-baton](https://github.com/frdminc/paseo-baton) (install and handoff fixes),
     [frdminc/paseo-session-recovery](https://github.com/frdminc/paseo-session-recovery) (prerelease support),
     [frdminc/paseo-vitals](https://github.com/frdminc/paseo-vitals) (macOS memory pressure) and
     [frdminc/herdr-park](https://github.com/frdminc/herdr-park) (a first test suite).
-49. Smaller tools for AI coding agents: [frdminc/ralph-tui](https://github.com/frdminc/ralph-tui) (Antigravity and
+51. Smaller tools for AI coding agents: [frdminc/ralph-tui](https://github.com/frdminc/ralph-tui) (Antigravity and
     Grok agent plugins), [frdminc/refined-antigravity-acp](https://github.com/frdminc/refined-antigravity-acp)
     (client name override), [frdminc/bb](https://github.com/frdminc/bb) (installer fix),
     [frdminc/coding_agent_account_manager](https://github.com/frdminc/coding_agent_account_manager) (Grok probe),
@@ -247,74 +248,74 @@ the change came from.
 
 ### AI: not development
 
-50. [djbclark/hermes-agent](https://github.com/djbclark/hermes-agent) (from Nous Research's
+52. [djbclark/hermes-agent](https://github.com/djbclark/hermes-agent) (from Nous Research's
     [Hermes Agent](https://github.com/NousResearch/hermes-agent)): my deployment's changes: a durable memory
     journal, cost guards, provider fixes and Telegram resume.
-51. [djbclark/superbrain](https://github.com/djbclark/superbrain) (from [sidinsearch/superbrain](https://github.com/sidinsearch/superbrain)): a self-hosted save-it-later app
+53. [djbclark/superbrain](https://github.com/djbclark/superbrain) (from [sidinsearch/superbrain](https://github.com/sidinsearch/superbrain)): a self-hosted save-it-later app
     for Instagram, YouTube and web links, with configurable categories, local-model routing and YouTube playlist
     sync added.
-52. [frdminc/VESTI](https://github.com/frdminc/VESTI) (icon fix, English README).
+54. [frdminc/VESTI](https://github.com/frdminc/VESTI) (icon fix, English README).
 
 ### Sysadmin and configuration management
 
-53. [djbclark/core](https://github.com/djbclark/core) and [djbclark/libntech](https://github.com/djbclark/libntech) →
+55. [djbclark/core](https://github.com/djbclark/core) and [djbclark/libntech](https://github.com/djbclark/libntech) →
     [cfengine/core](https://github.com/cfengine/core) and [NorthernTechHQ/libntech](https://github.com/NorthernTechHQ/libntech) (CFEngine): simulate-mode fixes, a `--simulate-json` option,
     JSON parsing and crash fixes.
-54. [frdminc/ShizukuTendCF](https://github.com/frdminc/ShizukuTendCF) (from [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku)): Shizuku that starts
+56. [frdminc/ShizukuTendCF](https://github.com/frdminc/ShizukuTendCF) (from [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku)): Shizuku that starts
     headless on unattended, fleet-managed Android devices, with fleet profiles, boot retry and a trusted-signer
-    allowlist. Made for item 15; for an ordinary phone, use upstream Shizuku.
-55. [frdminc/Obtainium](https://github.com/frdminc/Obtainium) (from
+    allowlist. Made for item 16; for an ordinary phone, use upstream Shizuku.
+57. [frdminc/Obtainium](https://github.com/frdminc/Obtainium) (from
     [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium)): Obtainium with a headless fleet-profile applier,
     `obtainium://` deep links and trusted-caller checks, partly offered upstream.
-56. [frdminc/AutoJs6](https://github.com/frdminc/AutoJs6) (from [SuperMonster003/AutoJs6](https://github.com/SuperMonster003/AutoJs6)):
+58. [frdminc/AutoJs6](https://github.com/frdminc/AutoJs6) (from [SuperMonster003/AutoJs6](https://github.com/SuperMonster003/AutoJs6)):
     fleet configuration profiles, file-path hardening and accessibility-service rebinding.
-57. [frdminc/termux-packages](https://github.com/frdminc/termux-packages) →
+59. [frdminc/termux-packages](https://github.com/frdminc/termux-packages) →
     [termux/termux-packages](https://github.com/termux/termux-packages): a CFEngine build fix.
-58. [frdminc/bcfg3](https://github.com/frdminc/bcfg3) → [bcfg3/bcfg3](https://github.com/bcfg3/bcfg3): the historical
+60. [frdminc/bcfg3](https://github.com/frdminc/bcfg3) → [bcfg3/bcfg3](https://github.com/bcfg3/bcfg3): the historical
     Bcfg2 papers added to the documentation.
 
 ### Android, keyboards and hardware
 
-59. [djbclark/plektra-djbclark](https://github.com/djbclark/plektra-djbclark) (from item 20): my upstream contributions
+61. [djbclark/plektra-djbclark](https://github.com/djbclark/plektra-djbclark) (from item 21): my upstream contributions
     to Plektra (autocorrect undo, Alt/Ctrl latching, Enter-to-send, device-test selectors) and personal builds.
     Not an official release.
-60. [frdminc/ShizukuPlus](https://github.com/frdminc/ShizukuPlus) (from
+62. [frdminc/ShizukuPlus](https://github.com/frdminc/ShizukuPlus) (from
     [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)): a fork of Shizuku+ with about 15 of my fix
     pull requests on thejaustin/ShizukuPlus, all closed upstream.
-61. [frdminc/physiboard](https://github.com/frdminc/physiboard) (from
+63. [frdminc/physiboard](https://github.com/frdminc/physiboard) (from
     [brobata/physiboard](https://github.com/brobata/physiboard)): a fork of PhysiBoard, a keyboard for the Unihertz
     Titan 2 Elite. My long-press behaviour screen pull request is closed and a docs and spec pull request is open. Its
     main branch is the 3.0 spec rewrite, not the shipping app.
 
 ### MIT, SIPB and Athena
 
-62. [djbcsipb/libkrun-sipb](https://github.com/djbcsipb/libkrun-sipb) and
+64. [djbcsipb/libkrun-sipb](https://github.com/djbcsipb/libkrun-sipb) and
     [djbcsipb/crun](https://github.com/djbcsipb/crun): libkrun and crun as patched for SIPB's Hyades microVM hosting
-    (TSI networking fixes, exec-server hardening); see item 31.
-63. [frdminc/libkrun](https://github.com/frdminc/libkrun) and [frdminc/libkrunfw](https://github.com/frdminc/libkrunfw)
+    (TSI networking fixes, exec-server hardening); see item 32.
+65. [frdminc/libkrun](https://github.com/frdminc/libkrun) and [frdminc/libkrunfw](https://github.com/frdminc/libkrunfw)
     → [libkrun/libkrun](https://github.com/libkrun/libkrun) and [libkrunfw](https://github.com/libkrun/libkrunfw): microVM init and TSI kernel-patch fixes.
-64. [frdminc/barnowl](https://github.com/frdminc/barnowl) → [barnowl/barnowl](https://github.com/barnowl/barnowl)
+66. [frdminc/barnowl](https://github.com/frdminc/barnowl) → [barnowl/barnowl](https://github.com/barnowl/barnowl)
     (Zephyr chat client): module loading, styles and header display fixes.
 
 ### Other apps
 
-65. [frdminc/bottom](https://github.com/frdminc/bottom) → [ClementTsang/bottom](https://github.com/ClementTsang/bottom)
+67. [frdminc/bottom](https://github.com/frdminc/bottom) → [ClementTsang/bottom](https://github.com/ClementTsang/bottom)
     (terminal system monitor): hidden-column width fix.
-66. [frdminc/plocate-macos](https://github.com/frdminc/plocate-macos) →
+68. [frdminc/plocate-macos](https://github.com/frdminc/plocate-macos) →
     [ylluminate/plocate-macos](https://github.com/ylluminate/plocate-macos) (fast `locate` for macOS): four firmlink and
     atime fixes.
-67. Apps: [djbclark/Thaw](https://github.com/djbclark/Thaw) (macOS menu bar manager),
+69. Apps: [djbclark/Thaw](https://github.com/djbclark/Thaw) (macOS menu bar manager),
     [frdminc/right-folder](https://github.com/frdminc/right-folder) (Mac Open and Save dialogs) and
     [djbclark/wastebin](https://github.com/djbclark/wastebin) (pastebin feature branches).
 
 ### Old forks and group repositories
 
-68. [pikans](https://github.com/pikans) house tools, with changes by its members:
+70. [pikans](https://github.com/pikans) house tools, with changes by its members:
     [simple-https-server](https://github.com/pikans/simple-https-server) (HTTPS file server with Let's Encrypt),
     [mealplan](https://github.com/pikans/mealplan), [musicazooing](https://github.com/pikans/musicazooing),
     [listproxy](https://github.com/pikans/listproxy) (Moira-list-gated HTTPS proxy),
     [gollum-public](https://github.com/pikans/gollum-public) and [pikarush](https://github.com/pikans/pikarush).
-69. Old experiments: [djbclark/huginn](https://github.com/djbclark/huginn) (Huginn agent branches),
+71. Old experiments: [djbclark/huginn](https://github.com/djbclark/huginn) (Huginn agent branches),
     [frdminc/picasa](https://github.com/frdminc/picasa) (Picasa database export) and
     [djbclark/SDL](https://github.com/djbclark/SDL) (SDL for the BlackBerry Term48 terminal).
 
