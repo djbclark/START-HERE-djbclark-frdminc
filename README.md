@@ -60,8 +60,8 @@ open issues on the frdminc one.
 11. [frdminc/warpbuild-pilot](https://github.com/frdminc/warpbuild-pilot): a scratch copy of item 9 for comparing
     WarpBuild runners with GitHub-hosted ones (`README-PILOT.md`).
 12. [frdminc/kobo-linux-ai-skill](https://github.com/frdminc/kobo-linux-ai-skill): an agent skill and prior-art guide for
-    developing software on Rakuten Kobo e-readers (embedded ARMv7hf Linux, NickelMenu, KOReader, FBInk), with the
-    design and device QA scaffold for a Paseo agent picklist e-ink web front-end; the server and UI are not built yet.
+    developing software on Rakuten Kobo e-readers (Firmware 6.x Qt 6, kobuild, Nickelite, NickelModManager, KOReader,
+    FBInk), with the design and device QA scaffold for a Paseo agent picklist e-ink web front-end; the server and UI are not built yet.
 
 #### Testing
 
