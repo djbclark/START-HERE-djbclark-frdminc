@@ -24,8 +24,8 @@ open issues on the frdminc one.
 
 #### Quota and accounts
 
-1. [djbclark/aiuse](https://github.com/djbclark/aiuse): a command that checks your AI coding subscriptions and ranks which quotas to use before they reset. On PyPI, and in the
-   Homebrew tap [djbclark/homebrew-aiuse](https://github.com/djbclark/homebrew-aiuse).
+1. [frdminc/aiuse](https://github.com/frdminc/aiuse): a command that checks your AI coding subscriptions and ranks which quotas to use before they reset. On PyPI, and in the
+   Homebrew tap [frdminc/homebrew-aiuse](https://github.com/frdminc/homebrew-aiuse).
 
 #### Paseo
 
